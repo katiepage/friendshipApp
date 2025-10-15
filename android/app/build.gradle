@@ -87,9 +87,9 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace 'com.anonymous.friendshipApp'
+    namespace 'com.anonymous.friendshipapp'
     defaultConfig {
-        applicationId 'com.anonymous.friendshipApp'
+        applicationId 'com.anonymous.friendshipapp'
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1

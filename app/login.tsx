@@ -2,8 +2,10 @@ import React, { useState } from 'react';
 import { View, TextInput, Button, Text, StyleSheet } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useRouter } from 'expo-router';
-import { logIn } from '../firebase/auth';
+import { logIn } from './auth';
 import { Link } from 'expo-router';
+import { signInWithGoogle } from './auth';
+
 
 export default function LoginScreen() {
   const router = useRouter();
@@ -55,6 +57,7 @@ export default function LoginScreen() {
         style={styles.input}
         secureTextEntry
       />
+<Button title="Sign In with Google" onPress={signInWithGoogle} />
 
       <Button title="Log In" onPress={handleLogin} />
       <View style={{ marginTop: 10 }} />

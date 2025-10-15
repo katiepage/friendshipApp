@@ -1,7 +1,7 @@
 import { View, Text, Button } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useRouter } from 'expo-router';
-import { logOut } from '../firebase/auth';
+import { logOut } from './auth';
 
 export default function HomeScreen() {
   const router = useRouter();

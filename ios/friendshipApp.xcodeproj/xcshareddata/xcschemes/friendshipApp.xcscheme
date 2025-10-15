@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-               BuildableName = "friendshipApp.app"
-               BlueprintName = "friendshipApp"
-               ReferencedContainer = "container:friendshipApp.xcodeproj">
+               BuildableName = "friendshipapp.app"
+               BlueprintName = "friendshipapp"
+               ReferencedContainer = "container:friendshipapp.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -33,9 +33,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "00E356ED1AD99517003FC87E"
-               BuildableName = "friendshipAppTests.xctest"
-               BlueprintName = "friendshipAppTests"
-               ReferencedContainer = "container:friendshipApp.xcodeproj">
+               BuildableName = "friendshipappTests.xctest"
+               BlueprintName = "friendshipappTests"
+               ReferencedContainer = "container:friendshipapp.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -55,9 +55,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "friendshipApp.app"
-            BlueprintName = "friendshipApp"
-            ReferencedContainer = "container:friendshipApp.xcodeproj">
+            BuildableName = "friendshipapp.app"
+            BlueprintName = "friendshipapp"
+            ReferencedContainer = "container:friendshipapp.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -72,9 +72,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "friendshipApp.app"
-            BlueprintName = "friendshipApp"
-            ReferencedContainer = "container:friendshipApp.xcodeproj">
+            BuildableName = "friendshipapp.app"
+            BlueprintName = "friendshipapp"
+            ReferencedContainer = "container:friendshipapp.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

@@ -1,4 +1,4 @@
-package com.anonymous.friendshipApp
+package com.anonymous.friendshipapp
 
 import android.os.Build
 import android.os.Bundle

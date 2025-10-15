@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { View, TextInput, Button, Text, StyleSheet } from 'react-native';
-import { resetPassword } from '../firebase/auth';
+import { resetPassword } from './auth';
 
 export default function ResetScreen() {
   const [email, setEmail] = useState('');

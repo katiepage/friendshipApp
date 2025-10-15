@@ -10,7 +10,12 @@
   "expo": {
     "updates": {
       "fallbackToCacheTimeout": 0
+    },
+    "android": {
+      "package": "com.anonymous.friendshipapp"
+    },
+    "ios": {
+      "bundleIdentifier": "com.anonymous.friendshipapp"
     }
-}
-
+  }
 }

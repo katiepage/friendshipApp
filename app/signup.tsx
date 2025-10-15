@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { View, TextInput, Button, Text, StyleSheet } from 'react-native';
 import { useRouter } from 'expo-router';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { signUp } from '../firebase/auth';
+import { signUp } from './auth';
 
 export default function SignupScreen() {
   const router = useRouter();
