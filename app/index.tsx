@@ -1,22 +1,33 @@
-import { Text, View } from 'react-native';
-import { useEffect } from 'react';
-import { firebaseApp } from '../firebaseConfig';
-import { getApps } from 'firebase/app';
+import { useEffect, useState } from 'react';
+import { View, Text, ActivityIndicator } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { getApp } from 'firebase/app';
-export default function HomeScreen() {
-useEffect(() => {
-  console.log('Firebase initialized:', !!firebaseApp.name);
+import { useRouter } from 'expo-router';
 
-  AsyncStorage.setItem('testKey', 'Hello Teaki!');
-  AsyncStorage.getItem('testKey').then(value => {
-    console.log('AsyncStorage test value:', value);
-  });
-}, []);
+export default function IndexScreen() {
+  const router = useRouter();
+  const [checking, setChecking] = useState(true);
+
+  useEffect(() => {
+    const checkLogin = async () => {
+      const loggedIn = await AsyncStorage.getItem('userLoggedIn');
+      console.log('Login flag on index:', loggedIn);
+
+      setTimeout(() => {
+        if (loggedIn === 'true') {
+          router.replace('/home');
+        } else {
+          router.replace('/login');
+        }
+      }, 0);
+    };
+
+    checkLogin();
+  }, []);
 
   return (
     <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center' }}>
-      <Text>Welcome to FriendshipApp 👋</Text>
+      <ActivityIndicator size="large" />
+      <Text>Checking login status…</Text>
     </View>
   );
 }

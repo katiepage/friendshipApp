@@ -1,4 +1,16 @@
 {
   "name": "friendshipApp",
-  "slug": "friendshipApp"
+  "slug": "friendshipApp",
+  "android": {
+    "package": "com.anonymous.friendshipApp"
+  },
+  "ios": {
+    "bundleIdentifier": "com.anonymous.friendshipApp"
+  },
+  "expo": {
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    }
+}
+
 }
